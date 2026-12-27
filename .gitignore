@@ -1,5 +1,16 @@
-# gcode for 3D printerCompiled class file
+# gcode for 3D printer
 *.gcode
 
-# Synology Diskstation
+# CAD / image editor backups and temp files
+*.bak
+*.pxm
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local MicroPython WiFi credentials
+micropython/wifi/secrets.py
+
+# OS files
 .DS_Store

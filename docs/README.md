@@ -11,7 +11,7 @@ Robot car with WiFi, programmed and controlled by MicroPython. The OLED screen g
 
 ## Project
 
-This car was build during ASA session III in 2019/2020 at the AISVN. In 11 weeks from February 24th to May 22nd we successfully created 8 robot cars. Here are some pictures of the finished products:
+This car was built during ASA session III in 2019/2020 at the AISVN. In 11 weeks from February 24th to May 22nd we successfully created 8 robot cars. Here are some pictures of the finished products:
 
 <img src="t400.jpg" width="48%"><img src="t400plus.jpg" width="48%">
 
@@ -19,7 +19,7 @@ This car was build during ASA session III in 2019/2020 at the AISVN. In 11 weeks
 
 Over the time of 3 months the students will reach different stages of their project, but here are some key features:
 
-- Central unit is a ESP8266 with 32 kByte RAM and 4 GByte Flash memory, running at 160 MHz.
+- Central unit is an ESP8266 with 32 kByte RAM and 4 MByte Flash memory, running at 160 MHz.
 - The programming language is [MicroPython](https://en.wikipedia.org/wiki/MicroPython) with an interactive prompt [REPL](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop).
 - The control unit is powered by a standard 5V powerbank.
 - The drive unit is a caterpillar base with two 12V motors.
@@ -34,7 +34,7 @@ The materials used for this project were ordered at [IC ĐÂY RỒI](https://icd
 |:--:|-------------|:------:|-----------:|--------:|:--------------:|
 |  1 |ESP8266 NodeMCU | 1     | 83000 VND| 83000 VND| [link thegioiic](https://thegioiic.com/products/lua-esp8266-cp2102-nodemcu-wifi-module) |
 | 2 |Motor Shield L293D | 1 | 30000 VND| 30000 VND| [link thegioiic](https://thegioiic.com/products/esp12e-lua-l293d-de-ra-chan-wifi-esp8266-nodemcu) |
-| 3 |OLED display 126x64 I2C | 1 | 79000 VND| 79000 VND| [link thegioiic](https://thegioiic.com/products/lcd-oled-0-96inch-128x64-iic-4pin-chu-trang) |
+| 3 |OLED display 128x64 I2C | 1 | 79000 VND| 79000 VND| [link thegioiic](https://thegioiic.com/products/lcd-oled-0-96inch-128x64-iic-4pin-chu-trang) |
 | 4 |Wires DuPont MF and FF | 20 |   300 VND| 6000 VND| [link thegioiic](https://thegioiic.com/products/day-be-cai-cai-dai-15cm) |
 | 5 |Robot caterpillar 12V unit | 1 | 483000 VND| 483000 VND| [link lazada.vn](https://www.lazada.vn/products/smart-tank-car-chassis-tracked-caterpillar-crawler-robot-platform-with-dual-dc-12v-motor-for-diy-for-arduino-t101-ptp101-i402162026-s693860633.html?spm=a2o4n.searchlist.list.162.24b0381feoC1Mg&search=1) |
 | 6 |Powerbank 10000 mAh 2 USB | 1 | 249000 VND| 249000 VND| [link nguyenkim](https://www.nguyenkim.com/pin-sac-du-phong-mili-power-shine-ii-hb-m90bk.html) |

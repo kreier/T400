@@ -5,7 +5,7 @@ from machine import I2C, Pin, RTC
 
 i2c = I2C(-1, Pin(12), Pin(14))
 display = ssd1306.SSD1306_I2C(128, 64, i2c)
-rtc = machine.RTC()
+rtc = RTC()
 rtc.datetime((2020, 1, 8, 0, 10, 1, 0, 0)) # fourth is day of week, fifth is hour
 now = rtc.datetime()
 
@@ -35,13 +35,14 @@ disp2dig(now[6], 76)
 display.show()
 
 while True:
-  if(rtc.datetime()[6] != now[6]):
-    disp2dig(now[6], 76)
-    if(rtc.datetime()[5] != now[5]):
-      disp2dig(now[5], 56)
-      if(rtc.datetime()[4] != now[4]):
-        disp2dig(now[4], 36)
-    now = rtc.datetime()
+  current = rtc.datetime()
+  if current[6] != now[6]:
+    disp2dig(current[6], 76)
+    if current[5] != now[5]:
+      disp2dig(current[5], 56)
+      if current[4] != now[4]:
+        disp2dig(current[4], 36)
+    now = current
     display.show()
     print("#", end="")
   utime.sleep_ms(77)

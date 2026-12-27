@@ -1,6 +1,6 @@
 # Text and graphics on 128x64 OLED i2c display
 
-We use pin D5 (GPIO14) as SDA and D6 (GPIO12) as SCL for the i2c bus. The driver library 1306.py should be installed on the device. You can show any image 128x64 monochrome image. For example:
+We use pin D5 (GPIO14) as SDA and D6 (GPIO12) as SCL for the i2c bus. The driver library `ssd1306.py` should be installed on the device. You can show any 128x64 monochrome image. For example:
 
 <img src="splash2.png"> <img src="splash3.png">
 
@@ -14,11 +14,11 @@ For comparison I ordered the slightly larger display with 1.3 inch as well. It n
 
 ## Convert images
 
-I use the online [tool from majer.ch](http://www.majer.ch/lcd/adf_bitmap.php) and convert the code from ', 0x87' to '\x87' in the bytearray. Follow this instructions:
+I use the online [tool from majer.ch](http://www.majer.ch/lcd/adf_bitmap.php) and convert the code from ', 0x87' to '\x87' in the bytearray. Follow these instructions:
 
 To create an image there is a description at [the micropython forum](https://forum.micropython.org/viewtopic.php?t=2974). In short deshipu says:
 
-The buffer in the previous exampe is created by scanning the original image pixel-by-pixel and setting the bits of the bytes depending on whether they are supposed to be on or off. The alignment of the bytes is as follows (example of a 16x16 image, the digits signify the bits of each byte):
+The buffer in the previous example is created by scanning the original image pixel-by-pixel and setting the bits of the bytes depending on whether they are supposed to be on or off. The alignment of the bytes is as follows (example of a 16x16 image, the digits signify the bits of each byte):
 
 ```
 a7 b7 c7 d7 e7 f7 g7 h7 i7 j7 k7 l7 m7 n7 o7 p7

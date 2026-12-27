@@ -1,13 +1,8 @@
 # Complete project details at https://RandomNerdTutorials.com
 
-try:
-  import usocket as socket
-except:
-  import socket
-
-from machine import Pin, I2C
+from machine import Pin
 import network
-import ssd1306
+import time
 
 import esp
 esp.osdebug(None)
@@ -15,19 +10,28 @@ esp.osdebug(None)
 import gc
 gc.collect()
 
-ssid = 'Hofkoh'
-password = 'kreier2013'
+try:
+  from secrets import WIFI_SSID as ssid, WIFI_PASSWORD as password
+except ImportError:
+  ssid = 'YOUR_WIFI_SSID'
+  password = 'YOUR_WIFI_PASSWORD'
 
 station = network.WLAN(network.STA_IF)
 
 station.active(True)
 station.connect(ssid, password)
 
-while station.isconnected() == False:
-  pass
+timeout_s = 15
+start = time.time()
+while not station.isconnected():
+  if time.time() - start > timeout_s:
+    print('Connection timed out')
+    break
+  time.sleep_ms(200)
 
-print('Connection successful')
-print(station.ifconfig())
+if station.isconnected():
+  print('Connection successful')
+  print(station.ifconfig())
 
 led = Pin(2, Pin.OUT)
 

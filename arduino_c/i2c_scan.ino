@@ -1,7 +1,8 @@
 #include <Wire.h>
  
 void setup() {
-  //Wire.begin(14, 12);
+  // T400 motorshield uses D1-D4; remap I2C to SDA=GPIO14 (D5), SCL=GPIO12 (D6)
+  Wire.begin(14, 12);
   Serial.begin(115200);
   Serial.println("\nI2C Scanner");
 }

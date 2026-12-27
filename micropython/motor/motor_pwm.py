@@ -14,36 +14,36 @@ M2.on() # forward
 print("Motor on")
 speed = 10
 
-while speed < 1030 :
+while speed < 1020:
   speed += 10
   time.sleep_ms(50)
-  pwm1.duty(speed)
-  pwm2.duty(speed)
+  pwm1.duty(min(speed, 1023))
+  pwm2.duty(min(speed, 1023))
   
 print("Max speed")
   
-while speed > 20:
+while speed > 0:
   speed -= 10
   time.sleep_ms(50)
-  pwm1.duty(speed)
-  pwm2.duty(speed)
+  pwm1.duty(max(speed, 0))
+  pwm2.duty(max(speed, 0))
 
 M1.off() # now backward
 M2.off()
 
-while speed < 1030 :
+while speed < 1020:
   speed += 10
   time.sleep_ms(50)
-  pwm1.duty(speed)
-  pwm2.duty(speed)
+  pwm1.duty(min(speed, 1023))
+  pwm2.duty(min(speed, 1023))
   
 print("Max speed")
   
-while speed > 20:
+while speed > 0:
   speed -= 10
   time.sleep_ms(50)
-  pwm1.duty(speed)
-  pwm2.duty(speed)
+  pwm1.duty(max(speed, 0))
+  pwm2.duty(max(speed, 0))
 
 pwm1.deinit()
 pwm2.deinit()
